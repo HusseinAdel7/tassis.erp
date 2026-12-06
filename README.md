@@ -41,3 +41,7 @@ tassis-website/
 * **متجاوب 100% (Mobile Responsive):** تجربة مثالية على الجوالات، الأجهزة اللوحية، وشاشات الحواسيب المكتبية.
 * **ربط مباشر مع واتساب:** حقول نموذج الديمو تقوم بصياغة رسالة واتساب جاهزة ببيانات العميل واسم شركته لفتح المحادثة الفورية بضغطة واحدة.
 * **معرض أعمال متكامل:** تسويق لمنظومات الحسابات، الكاشير والمطاعم، المستشفيات والعيادات، المخازن والباركود، والفاتورة الإلكترونية.
+
+## Updating the site
+The CSS and JS links carry a version (`?v=20261206`) so visitors get the new files as soon as a page changes.
+When you change `assets/css/style.css` or a file in `assets/js/`, raise that number in every `.html` page.
