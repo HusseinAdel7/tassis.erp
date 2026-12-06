@@ -5223,3 +5223,57 @@ html[data-theme='dark'] .sp-chip.on { color: var(--primary); }
   .sp-row { font-size: 0.8rem; }
   .hero-stats.sp-stats .stat-number { font-size: 1.25rem; }
 }
+
+/* --------------------------------------------------------------------------
+   Comparison: Tassis vs Excel and notebooks vs installed programs (#compare)
+   -------------------------------------------------------------------------- */
+.cmp-vs { display: none; justify-content: center; gap: 0.4rem; margin-bottom: 1rem; flex-wrap: wrap; }
+.cmp-vs button {
+  font: inherit; font-weight: 800; font-size: 0.85rem; padding: 0.45rem 0.9rem; border-radius: var(--radius-full);
+  border: 1.5px solid var(--border-color); background: var(--bg-surface); color: var(--text-main); cursor: pointer;
+}
+.cmp-vs button.on { border-color: var(--primary); background: var(--primary-light); color: var(--primary-dark); }
+html[data-theme='dark'] .cmp-vs button.on { color: var(--primary); }
+
+.cmp-table {
+  max-width: 1060px; margin: 0 auto; background: var(--bg-surface); border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg); box-shadow: var(--shadow-float); overflow: hidden;
+}
+.cmp-row { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; border-bottom: 1px solid var(--border-light); }
+.cmp-row:last-child { border-bottom: 0; }
+.cmp-cell { padding: 0.85rem 1rem; display: flex; align-items: center; gap: 0.55rem; font-size: 0.92rem; color: var(--text-main); }
+.cmp-feat { font-weight: 800; }
+.cmp-feat i { width: 30px; height: 30px; flex: none; border-radius: 9px; display: grid; place-items: center; background: var(--bg-subtle); color: var(--text-muted); font-size: 0.85rem; }
+.cmp-us { background: var(--primary-light); font-weight: 800; }
+.cmp-them { color: var(--text-muted); font-weight: 600; }
+.cmp-mark { flex: none; width: 22px; height: 22px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 0.7rem; color: #fff; }
+.cmp-mark.ok { background: var(--primary); }
+.cmp-mark.meh { background: var(--amber-accent); }
+.cmp-mark.no { background: var(--rose-accent); }
+
+.cmp-top .cmp-cell { padding: 1.1rem 1rem; font-weight: 900; font-size: 1rem; justify-content: center; text-align: center; flex-direction: column; gap: 0.2rem; }
+.cmp-top .cmp-cell small { font-weight: 600; color: var(--text-muted); font-size: 0.76rem; }
+.cmp-top .cmp-feat { align-items: flex-start; }
+.cmp-top .cmp-us { background: var(--primary); color: #fff; position: relative; padding-top: 1.7rem; }
+.cmp-top .cmp-us small { color: rgba(255, 255, 255, 0.85); }
+.cmp-badge {
+  position: absolute; top: -1px; inset-inline: 0; margin: auto; width: max-content; font-size: 0.68rem;
+  background: #fff; color: var(--primary-dark); padding: 0.05rem 0.55rem; border-radius: 0 0 8px 8px;
+}
+
+.cmp-foot { max-width: 1060px; margin: 1.4rem auto 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.cmp-legend { display: flex; gap: 1rem; color: var(--text-muted); font-size: 0.8rem; font-weight: 700; flex-wrap: wrap; }
+.cmp-legend span { display: inline-flex; gap: 0.35rem; align-items: center; }
+.cmp-fine { color: var(--text-muted); font-size: 0.78rem; margin: 0.9rem auto 0; text-align: center; max-width: 1060px; }
+
+@media (max-width: 760px) {
+  .cmp-vs { display: flex; }
+  .cmp-row { grid-template-columns: 1.3fr 1fr 1fr; }
+  .cmp-table [data-col='excel'], .cmp-table [data-col='old'] { display: none; }
+  .cmp-table[data-vs='excel'] [data-col='excel'], .cmp-table[data-vs='old'] [data-col='old'] { display: flex; }
+  .cmp-cell { padding: 0.65rem 0.55rem; font-size: 0.8rem; gap: 0.4rem; line-height: 1.5; }
+  .cmp-mark { width: 18px; height: 18px; font-size: 0.6rem; }
+  .cmp-top .cmp-cell { font-size: 0.88rem; padding: 0.9rem 0.5rem; }
+  .cmp-feat i { display: none; }
+  .cmp-foot { justify-content: center; }
+}

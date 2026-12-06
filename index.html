@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261206" />
+  <link rel="stylesheet" href="assets/css/style.css?v=2026120602" />
 </head>
 <body>
 
@@ -246,6 +246,109 @@
           </ul>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Comparison (مقارنة): Tassis vs Excel and notebooks vs installed programs
+       ========================================================================== -->
+  <section class="section" id="compare">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">
+          <i class="fa-solid fa-scale-balanced"></i>
+          <span>قارن بنفسك</span>
+        </span>
+        <h2 class="section-title">ليه تأسيس بدل الإكسل والدفتر؟</h2>
+        <p class="section-desc">مقارنة صريحة بين اللي بتعمله دلوقتي واللي هتعمله بتأسيس. من غير مبالغة.</p>
+      </div>
+
+      <div class="cmp-vs" id="cmpVs" role="tablist" aria-label="قارن تأسيس بـ">
+        <button type="button" class="on" data-vs="excel" role="tab" aria-selected="true">ضد الإكسل والدفتر</button>
+        <button type="button" data-vs="old" role="tab" aria-selected="false">ضد البرامج التقليدية</button>
+      </div>
+
+      <div class="cmp-table" id="cmpTable" data-vs="excel" role="table" aria-label="مقارنة تأسيس بالإكسل والبرامج التقليدية">
+        <div class="cmp-row cmp-top" role="row">
+          <div class="cmp-cell cmp-feat" role="columnheader">اللي محتاجه</div>
+          <div class="cmp-cell cmp-us" data-col="us" role="columnheader"><span class="cmp-badge">الأنسب ليك</span>تأسيس<small>على النت · من أي جهاز</small></div>
+          <div class="cmp-cell cmp-them" data-col="excel" role="columnheader">الإكسل والدفتر<small>يدوي</small></div>
+          <div class="cmp-cell cmp-them" data-col="old" role="columnheader">البرامج التقليدية<small>متسطّبة على جهاز</small></div>
+        </div>
+          <div class="cmp-row" role="row">
+            <div class="cmp-cell cmp-feat" role="rowheader"><i class="fa-solid fa-mobile-screen"></i>تشتغل من الموبايل والكمبيوتر من أي مكان</div>
+            <div class="cmp-cell cmp-us" data-col="us" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>من أي جهاز</div>
+            <div class="cmp-cell cmp-them" data-col="excel" role="cell"><i class="cmp-mark meh fa-solid fa-minus" aria-label="جزئي"></i>ملف على جهاز واحد</div>
+            <div class="cmp-cell cmp-them" data-col="old" role="cell"><i class="cmp-mark no fa-solid fa-xmark" aria-label="مش موجود"></i>على جهاز المحل بس</div>
+          </div>
+          <div class="cmp-row" role="row">
+            <div class="cmp-cell cmp-feat" role="rowheader"><i class="fa-solid fa-bolt"></i>تبدأ في دقيقة من غير تسطيب</div>
+            <div class="cmp-cell cmp-us" data-col="us" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>دقيقة واحدة</div>
+            <div class="cmp-cell cmp-them" data-col="excel" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>على طول</div>
+            <div class="cmp-cell cmp-them" data-col="old" role="cell"><i class="cmp-mark no fa-solid fa-xmark" aria-label="مش موجود"></i>تسطيب وإعداد</div>
+          </div>
+          <div class="cmp-row" role="row">
+            <div class="cmp-cell cmp-feat" role="rowheader"><i class="fa-solid fa-barcode"></i>كاشير وفواتير بالباركود</div>
+            <div class="cmp-cell cmp-us" data-col="us" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>جاهز</div>
+            <div class="cmp-cell cmp-them" data-col="excel" role="cell"><i class="cmp-mark no fa-solid fa-xmark" aria-label="مش موجود"></i>يدوي</div>
+            <div class="cmp-cell cmp-them" data-col="old" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>غالباً موجود</div>
+          </div>
+          <div class="cmp-row" role="row">
+            <div class="cmp-cell cmp-feat" role="rowheader"><i class="fa-solid fa-boxes-stacked"></i>المخزون يتخصم لوحده مع كل فاتورة</div>
+            <div class="cmp-cell cmp-us" data-col="us" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>أوتوماتيك</div>
+            <div class="cmp-cell cmp-them" data-col="excel" role="cell"><i class="cmp-mark no fa-solid fa-xmark" aria-label="مش موجود"></i>بتعدّله بإيدك</div>
+            <div class="cmp-cell cmp-them" data-col="old" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>غالباً موجود</div>
+          </div>
+          <div class="cmp-row" role="row">
+            <div class="cmp-cell cmp-feat" role="rowheader"><i class="fa-solid fa-scale-balanced"></i>قيود وقوائم مالية من غير محاسب يكتبها</div>
+            <div class="cmp-cell cmp-us" data-col="us" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>أوتوماتيك</div>
+            <div class="cmp-cell cmp-them" data-col="excel" role="cell"><i class="cmp-mark no fa-solid fa-xmark" aria-label="مش موجود"></i>محتاج محاسب</div>
+            <div class="cmp-cell cmp-them" data-col="old" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>غالباً موجود</div>
+          </div>
+          <div class="cmp-row" role="row">
+            <div class="cmp-cell cmp-feat" role="rowheader"><i class="fa-solid fa-mug-hot"></i>شاشات للكافيه والمطبخ والعيادة والمصنع</div>
+            <div class="cmp-cell cmp-us" data-col="us" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>جوه نفس البرنامج</div>
+            <div class="cmp-cell cmp-them" data-col="excel" role="cell"><i class="cmp-mark no fa-solid fa-xmark" aria-label="مش موجود"></i>مش موجود</div>
+            <div class="cmp-cell cmp-them" data-col="old" role="cell"><i class="cmp-mark meh fa-solid fa-minus" aria-label="جزئي"></i>برنامج منفصل غالباً</div>
+          </div>
+          <div class="cmp-row" role="row">
+            <div class="cmp-cell cmp-feat" role="rowheader"><i class="fa-solid fa-user-shield"></i>صلاحيات لكل موظف وسجل بكل عملية</div>
+            <div class="cmp-cell cmp-us" data-col="us" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>مين عمل إيه وإمتى</div>
+            <div class="cmp-cell cmp-them" data-col="excel" role="cell"><i class="cmp-mark no fa-solid fa-xmark" aria-label="مش موجود"></i>أي حد يعدّل</div>
+            <div class="cmp-cell cmp-them" data-col="old" role="cell"><i class="cmp-mark meh fa-solid fa-minus" aria-label="جزئي"></i>جزئي</div>
+          </div>
+          <div class="cmp-row" role="row">
+            <div class="cmp-cell cmp-feat" role="rowheader"><i class="fa-solid fa-cloud-arrow-up"></i>نسخة احتياطية كل يوم</div>
+            <div class="cmp-cell cmp-us" data-col="us" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>أوتوماتيك</div>
+            <div class="cmp-cell cmp-them" data-col="excel" role="cell"><i class="cmp-mark no fa-solid fa-xmark" aria-label="مش موجود"></i>عليك</div>
+            <div class="cmp-cell cmp-them" data-col="old" role="cell"><i class="cmp-mark meh fa-solid fa-minus" aria-label="جزئي"></i>عليك تفتكر</div>
+          </div>
+          <div class="cmp-row" role="row">
+            <div class="cmp-cell cmp-feat" role="rowheader"><i class="fa-solid fa-wand-magic-sparkles"></i>مميزات جديدة من غير ما تعمل حاجة</div>
+            <div class="cmp-cell cmp-us" data-col="us" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>كل أسبوع</div>
+            <div class="cmp-cell cmp-them" data-col="excel" role="cell"><i class="cmp-mark no fa-solid fa-xmark" aria-label="مش موجود"></i>—</div>
+            <div class="cmp-cell cmp-them" data-col="old" role="cell"><i class="cmp-mark meh fa-solid fa-minus" aria-label="جزئي"></i>ترقية بفلوس غالباً</div>
+          </div>
+          <div class="cmp-row" role="row">
+            <div class="cmp-cell cmp-feat" role="rowheader"><i class="fa-solid fa-tag"></i>تبدأ بكام؟</div>
+            <div class="cmp-cell cmp-us" data-col="us" role="cell"><i class="cmp-mark ok fa-solid fa-check" aria-label="موجود"></i>تجربة 14 يوم مجاناً</div>
+            <div class="cmp-cell cmp-them" data-col="excel" role="cell"><i class="cmp-mark meh fa-solid fa-minus" aria-label="جزئي"></i>مجاني بس بياكل وقتك</div>
+            <div class="cmp-cell cmp-them" data-col="old" role="cell"><i class="cmp-mark meh fa-solid fa-minus" aria-label="جزئي"></i>رخصة + جهاز</div>
+          </div>
+      </div>
+
+      <div class="cmp-foot">
+        <div class="cmp-legend">
+          <span><i class="cmp-mark ok fa-solid fa-check"></i> موجود</span>
+          <span><i class="cmp-mark meh fa-solid fa-minus"></i> جزئي أو بتكلفة زيادة</span>
+          <span><i class="cmp-mark no fa-solid fa-xmark"></i> مش موجود</span>
+        </div>
+        <a href="https://tassis.tech/start-trial" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-rocket"></i>
+          <span>جرّب الفرق بنفسك مجاناً 14 يوم</span>
+        </a>
+      </div>
+      <p class="cmp-fine">«البرامج التقليدية» يعني برامج المحاسبة اللي بتتسطّب على جهاز في المحل. المميزات بتختلف من برنامج للتاني.</p>
     </div>
   </section>
 
@@ -1928,7 +2031,8 @@
   </div>
 
   <!-- Scripts -->
-  <script src="assets/js/main.js?v=20261206"></script>
-  <script src="assets/js/sector-picker.js?v=20261206"></script>
+  <script src="assets/js/main.js?v=2026120602"></script>
+  <script src="assets/js/sector-picker.js?v=2026120602"></script>
+  <script src="assets/js/compare.js?v=2026120602"></script>
 </body>
 </html>
