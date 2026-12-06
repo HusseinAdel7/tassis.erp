@@ -100,19 +100,36 @@
           <span>الجيل الأحدث من أنظمة إدارة الأعمال والمحاسبة 2026</span>
         </div>
 
-        <h1 class="hero-title">
+        <!-- Sector picker: "see your program in 10 seconds" (assets/js/sector-picker.js) -->
+        <div class="sp-ask" id="spAsk">
+          <span class="sp-dot"></span>
+          <span>إنت شغال في إيه؟ اختار وشوف برنامجك</span>
+        </div>
+        <div class="sp-chips" id="spChips" role="tablist" aria-label="اختار نشاطك">
+          <button type="button" class="sp-chip" data-sector="commercial" role="tab" aria-selected="false"><i class="fa-solid fa-cart-shopping"></i>محل أو شركة تجارية</button>
+          <button type="button" class="sp-chip" data-sector="cafe" role="tab" aria-selected="false"><i class="fa-solid fa-mug-hot"></i>كافيه أو مطعم</button>
+          <button type="button" class="sp-chip" data-sector="hospital" role="tab" aria-selected="false"><i class="fa-solid fa-hospital"></i>عيادة أو مستشفى</button>
+          <button type="button" class="sp-chip" data-sector="factory" role="tab" aria-selected="false"><i class="fa-solid fa-industry"></i>مصنع</button>
+          <button type="button" class="sp-chip" data-sector="general" role="tab" aria-selected="false"><i class="fa-solid fa-layer-group"></i>نشاط تاني</button>
+        </div>
+
+        <div class="sp-split" id="spSplit">
+        <div class="sp-main">
+        <h1 class="hero-title" id="spTitle">
           منظومة <span class="text-gradient">تأسيس</span><br />
           القواعد الراسخة لنمو وتوسع أعمالك
         </h1>
 
-        <p class="hero-subtitle">
+        <p class="hero-subtitle" id="spSub">
           نظام ERP متكامل يجمع بين قوة المحاسبة المالية، سرعة نقاط البيع POS، دقة إدارة المخازن والمستودعات، واحترافية شؤون الموظفين، مع حلول متقدمة للمطاعم والمراكز الطبية.
         </p>
 
+        <ul class="sp-gains" id="spGains" hidden></ul>
+
         <div class="hero-cta">
-          <a href="https://tassis.tech/start-trial" class="btn btn-primary btn-lg">
+          <a href="https://tassis.tech/start-trial" class="btn btn-primary btn-lg" id="spCta">
             <i class="fa-solid fa-rocket"></i>
-            <span>جرّب مجاناً 14 يوم</span>
+            <span id="spCtaText">جرّب مجاناً 14 يوم</span>
           </a>
           <a href="#screens" class="btn btn-secondary btn-lg">
             <i class="fa-solid fa-eye"></i>
@@ -120,8 +137,13 @@
           </a>
         </div>
 
+        <p class="sp-fine" id="spFine" hidden><i class="fa-solid fa-circle-check"></i> من غير فيزا · بيانات نموذجية من نشاطك جاهزة · تبدأ في دقيقة</p>
+        </div>
+        <div class="sp-app" id="spApp" hidden aria-live="polite"></div>
+        </div>
+
         <!-- Quick Metrics Counter Ribbon -->
-        <div class="hero-stats">
+        <div class="hero-stats" id="spStats">
           <div class="stat-item">
             <span class="stat-number">99.9%</span>
             <span class="stat-label">استقرار وموثوقية تشغيل</span>
@@ -161,7 +183,7 @@
 
       <div class="sectors-grid">
         <!-- Sector 1: Retail & Wholesale -->
-        <div class="sector-card">
+        <div class="sector-card" data-sector="commercial">
           <div class="sector-icon">
             <i class="fa-solid fa-store"></i>
           </div>
@@ -177,7 +199,7 @@
         </div>
 
         <!-- Sector 2: F&B -->
-        <div class="sector-card">
+        <div class="sector-card" data-sector="cafe">
           <div class="sector-icon">
             <i class="fa-solid fa-utensils"></i>
           </div>
@@ -193,7 +215,7 @@
         </div>
 
         <!-- Sector 3: Healthcare -->
-        <div class="sector-card">
+        <div class="sector-card" data-sector="hospital">
           <div class="sector-icon">
             <i class="fa-solid fa-hospital-user"></i>
           </div>
@@ -1907,5 +1929,6 @@
 
   <!-- Scripts -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/sector-picker.js"></script>
 </body>
 </html>
