@@ -4777,18 +4777,8 @@ html[data-theme='dark'] .tdb-phone-shell {
 }
 
 /* Mobile & Tablet Screens (<= 768px): Tailored Mobile App Experience */
-@media (max-width: 768px) {
-  /* Prevent any horizontal screen shaking */
-  html, body {
-    overflow-x: hidden !important;
-    width: 100%;
-  }
-
-  .container {
-    padding-left: 1rem;
-    padding-right: 1rem;
-  }
-
+/* Header: the menu button and drawer take over below 1100px, where the links and buttons no longer fit. */
+@media (max-width: 1100px) {
   /* Header adjustments */
   .desktop-only-btn {
     display: none !important;
@@ -4816,6 +4806,7 @@ html[data-theme='dark'] .tdb-phone-shell {
   .nav-links {
     display: flex !important;
     flex-direction: column;
+    align-items: stretch;
     position: fixed;
     top: 76px;
     left: 0;
@@ -4885,6 +4876,19 @@ html[data-theme='dark'] .tdb-phone-shell {
     margin-top: 0.85rem;
     padding-top: 0.85rem;
     border-top: 1px dashed var(--border-color);
+  }
+}
+
+@media (max-width: 768px) {
+  /* Prevent any horizontal screen shaking */
+  html, body {
+    overflow-x: hidden !important;
+    width: 100%;
+  }
+
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
 
   /* Hero Section Mobile */
@@ -5284,11 +5288,18 @@ html[data-theme='dark'] .cmp-vs button.on { color: var(--primary); }
    -------------------------------------------------------------------------- */
 
 /* Header: icons only in the mobile drawer; WhatsApp is an icon everywhere. */
-@media (min-width: 769px) {
+@media (min-width: 1101px) {
   .nav-links .nav-link i { display: none; }
   .nav-actions .mobile-nav-wa { display: inline-flex; width: 42px; height: 42px; border-radius: 12px; }
 }
 .nav-actions .btn-sm.btn-secondary { box-shadow: none; }
+/* Between the drawer and wide screens: drop the demo button and the slogan so one row still fits. */
+@media (min-width: 1101px) and (max-width: 1340px) {
+  .nav-actions .btn-secondary.desktop-only-btn { display: none; }
+  .nav-wrap { gap: 0.75rem; }
+  .nav-links { gap: 0.75rem; }
+  .brand-slogan { display: none; }
+}
 
 /* Hero */
 .hero-grid,
