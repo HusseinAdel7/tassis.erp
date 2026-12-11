@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=2026120602" />
+  <link rel="stylesheet" href="assets/css/style.css?v=2026121101" />
 </head>
 <body>
 
@@ -36,6 +36,7 @@
       <nav class="nav-links" id="mainNavLinks">
         <a href="#overview" class="nav-link active"><i class="fa-solid fa-house"></i> <span>الرئيسية</span></a>
         <a href="#sectors" class="nav-link"><i class="fa-solid fa-briefcase"></i> <span>القطاعات</span></a>
+        <a href="#compare" class="nav-link"><i class="fa-solid fa-scale-balanced"></i> <span>المقارنة</span></a>
         <a href="#screens" class="nav-link"><i class="fa-solid fa-gamepad"></i> <span>الشاشات الحية</span></a>
         <a href="#faq" class="nav-link"><i class="fa-solid fa-circle-question"></i> <span>الأسئلة الشائعة</span></a>
         <a href="#demo" class="nav-link"><i class="fa-solid fa-headset"></i> <span>تواصل معنا</span></a>
@@ -68,14 +69,11 @@
           <i class="fa-brands fa-whatsapp"></i>
         </a>
 
-        <a href="https://wa.me/201145520182" target="_blank" class="btn btn-whatsapp btn-sm js-direct-wa desktop-only-btn" title="واتساب مباشر">
-          <i class="fa-brands fa-whatsapp"></i>
-          <span>واتساب فوري</span>
-        </a>
-
-        <a href="#demo" class="btn btn-primary btn-sm desktop-only-btn">
-          <i class="fa-solid fa-calendar-check"></i>
+        <a href="#demo" class="btn btn-secondary btn-sm desktop-only-btn">
           <span>حجز ديمو حي</span>
+        </a>
+        <a href="https://tassis.tech/start-trial" class="btn btn-primary btn-sm desktop-only-btn">
+          <span>جرّب مجاناً</span>
         </a>
 
         <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="القائمة">
@@ -94,13 +92,64 @@
     <div class="hero-glow-secondary"></div>
 
     <div class="container">
-      <div class="hero-text-wrap">
-        <div class="hero-badge anim-float">
-          <i class="fa-solid fa-sparkles"></i>
-          <span>الجيل الأحدث من أنظمة إدارة الأعمال والمحاسبة 2026</span>
+      <div class="hero-grid sp-split" id="spSplit">
+        <div class="sp-main hero-copy">
+          <a href="features.html" class="hero-pill">
+            <b>جديد</b>
+            <span>الجرد اليومي في دقيقة واحدة</span>
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+
+          <h1 class="hero-title" id="spTitle">
+            حساباتك ومخزنك وكاشيرك<br />
+            <span class="text-gradient">في برنامج واحد</span>
+          </h1>
+
+          <p class="hero-subtitle" id="spSub">
+            تأسيس بيجمع المحاسبة ونقاط البيع والمخازن والموظفين في مكان واحد، يشتغل من أي جهاز، ومن غير ما تحتاج محاسب يفهّمك.
+          </p>
+
+          <ul class="sp-gains" id="spGains" hidden></ul>
+
+          <div class="hero-cta">
+            <a href="https://tassis.tech/start-trial" class="btn btn-primary btn-lg" id="spCta">
+              <i class="fa-solid fa-rocket"></i>
+              <span id="spCtaText">جرّب مجاناً 14 يوم</span>
+            </a>
+            <a href="#screens" class="btn btn-secondary btn-lg">
+              <i class="fa-solid fa-play"></i>
+              <span>شوف البرنامج شغال</span>
+            </a>
+          </div>
+
+          <p class="sp-fine hero-fine" id="spFine">
+            <span><i class="fa-solid fa-circle-check"></i> من غير فيزا</span>
+            <span><i class="fa-solid fa-circle-check"></i> تبدأ في دقيقة</span>
+            <span><i class="fa-solid fa-circle-check"></i> دعم بالعربي</span>
+          </p>
         </div>
 
-        <!-- Sector picker: "see your program in 10 seconds" (assets/js/sector-picker.js) -->
+        <div class="hero-visual">
+          <div class="hero-shot">
+            <div class="hero-frame">
+              <div class="hero-frame-bar"><span></span><span></span><span></span><b>tassis.tech</b></div>
+              <img src="assets/images/mockups/app-dashboard.png" alt="شاشة مركز التقارير في برنامج تأسيس" width="1024" height="760" />
+            </div>
+            <div class="hero-float hero-float-1">
+              <span class="hf-ic green"><i class="fa-solid fa-receipt"></i></span>
+              <div><small>فاتورة بيع جديدة</small><strong>1,250 ج.م</strong></div>
+            </div>
+            <div class="hero-float hero-float-2">
+              <span class="hf-ic amber"><i class="fa-solid fa-triangle-exclamation"></i></span>
+              <div><small>تنبيه مخزن</small><strong>سكر 1ك قرّب يخلص</strong></div>
+            </div>
+          </div>
+          <div class="sp-app" id="spApp" hidden aria-live="polite"></div>
+        </div>
+      </div>
+
+      <!-- Sector picker: "see your program in 10 seconds" (assets/js/sector-picker.js) -->
+      <div class="sp-strip">
         <div class="sp-ask" id="spAsk">
           <span class="sp-dot"></span>
           <span>إنت شغال في إيه؟ اختار وشوف برنامجك</span>
@@ -112,54 +161,25 @@
           <button type="button" class="sp-chip" data-sector="factory" role="tab" aria-selected="false"><i class="fa-solid fa-industry"></i>مصنع</button>
           <button type="button" class="sp-chip" data-sector="general" role="tab" aria-selected="false"><i class="fa-solid fa-layer-group"></i>نشاط تاني</button>
         </div>
+      </div>
 
-        <div class="sp-split" id="spSplit">
-        <div class="sp-main">
-        <h1 class="hero-title" id="spTitle">
-          منظومة <span class="text-gradient">تأسيس</span><br />
-          القواعد الراسخة لنمو وتوسع أعمالك
-        </h1>
-
-        <p class="hero-subtitle" id="spSub">
-          نظام ERP متكامل يجمع بين قوة المحاسبة المالية، سرعة نقاط البيع POS، دقة إدارة المخازن والمستودعات، واحترافية شؤون الموظفين، مع حلول متقدمة للمطاعم والمراكز الطبية.
-        </p>
-
-        <ul class="sp-gains" id="spGains" hidden></ul>
-
-        <div class="hero-cta">
-          <a href="https://tassis.tech/start-trial" class="btn btn-primary btn-lg" id="spCta">
-            <i class="fa-solid fa-rocket"></i>
-            <span id="spCtaText">جرّب مجاناً 14 يوم</span>
-          </a>
-          <a href="#screens" class="btn btn-secondary btn-lg">
-            <i class="fa-solid fa-eye"></i>
-            <span>شاهد شاشات النظام الحية</span>
-          </a>
+      <!-- What a visitor can check for themself, instead of generic figures -->
+      <div class="hero-stats" id="spStats">
+        <div class="stat-item">
+          <span class="stat-number">دقيقة</span>
+          <span class="stat-label">من التسجيل لأول فاتورة</span>
         </div>
-
-        <p class="sp-fine" id="spFine" hidden><i class="fa-solid fa-circle-check"></i> من غير فيزا · بيانات نموذجية من نشاطك جاهزة · تبدأ في دقيقة</p>
+        <div class="stat-item">
+          <span class="stat-number">+50</span>
+          <span class="stat-label">تقرير مالي جاهز</span>
         </div>
-        <div class="sp-app" id="spApp" hidden aria-live="polite"></div>
+        <div class="stat-item">
+          <span class="stat-number">أي جهاز</span>
+          <span class="stat-label">موبايل، تابلت أو كمبيوتر</span>
         </div>
-
-        <!-- Quick Metrics Counter Ribbon -->
-        <div class="hero-stats" id="spStats">
-          <div class="stat-item">
-            <span class="stat-number">99.9%</span>
-            <span class="stat-label">استقرار وموثوقية تشغيل</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">+10</span>
-            <span class="stat-label">قطاعات تجارية وطبية مدعومة</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">+50</span>
-            <span class="stat-label">تقريراً تحليلياً ومالياً فورياً</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">24/7</span>
-            <span class="stat-label">دعم فني وضمان استمرارية</span>
-          </div>
+        <div class="stat-item">
+          <span class="stat-number">كل يوم</span>
+          <span class="stat-label">نسخة احتياطية أوتوماتيك</span>
         </div>
       </div>
     </div>
@@ -168,7 +188,7 @@
   <!-- ==========================================================================
        Business Sectors (قطاعات تأسيس)
        ========================================================================== -->
-  <section class="section section-subtle" id="sectors">
+  <section class="section section-ink" id="sectors">
     <div class="container">
       <div class="section-header">
         <span class="section-tag">
@@ -196,6 +216,7 @@
             <li><i class="fa-solid fa-check-circle"></i> حسابات العملاء والحد الائتماني للآجل</li>
             <li><i class="fa-solid fa-check-circle"></i> تعدد وحدات القياس (قطعة، دستة، كرتونة)</li>
           </ul>
+          <a href="features.html" class="sector-link">شوف التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
         </div>
 
         <!-- Sector 2: F&B -->
@@ -212,6 +233,7 @@
             <li><i class="fa-solid fa-check-circle"></i> تقسيم الفاتورة ودمج الطاولات بمرونة</li>
             <li><i class="fa-solid fa-check-circle"></i> مراقبة تكلفة الوجبات والمكونات الهالكة</li>
           </ul>
+          <a href="features.html" class="sector-link">شوف التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
         </div>
 
         <!-- Sector 3: Healthcare -->
@@ -228,6 +250,7 @@
             <li><i class="fa-solid fa-check-circle"></i> ربط الفحوصات والخدمات بالفاتورة آلياً</li>
             <li><i class="fa-solid fa-check-circle"></i> إدارة نوبتجيات الأطباء والتمريض</li>
           </ul>
+          <a href="features.html" class="sector-link">شوف التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
         </div>
 
         <!-- Sector 4: Warehouses -->
@@ -244,6 +267,7 @@
             <li><i class="fa-solid fa-check-circle"></i> تنبيهات الأصناف الراكدة والتكدس</li>
             <li><i class="fa-solid fa-check-circle"></i> متابعة المناديب وحركات التوزيع</li>
           </ul>
+          <a href="features.html" class="sector-link">شوف التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
         </div>
       </div>
     </div>
@@ -507,21 +531,21 @@
                       <!-- 1: الأصناف -->
                       <div class="tdb-kpi-mirror-card">
                         <div class="tdb-kpi-icon-box green"><i class="fa-solid fa-cubes"></i></div>
-                        <div class="tdb-kpi-val">0</div>
+                        <div class="tdb-kpi-val">248</div>
                         <div class="tdb-kpi-label">الأصناف</div>
                       </div>
 
                       <!-- 2: المخازن -->
                       <div class="tdb-kpi-mirror-card">
                         <div class="tdb-kpi-icon-box teal"><i class="fa-solid fa-warehouse"></i></div>
-                        <div class="tdb-kpi-val">0</div>
+                        <div class="tdb-kpi-val">3</div>
                         <div class="tdb-kpi-label">المخازن</div>
                       </div>
 
                       <!-- 3: الموردون -->
                       <div class="tdb-kpi-mirror-card">
                         <div class="tdb-kpi-icon-box blue"><i class="fa-solid fa-truck"></i></div>
-                        <div class="tdb-kpi-val">0</div>
+                        <div class="tdb-kpi-val">18</div>
                         <div class="tdb-kpi-label">الموردون</div>
                       </div>
 
@@ -542,14 +566,14 @@
                       <!-- 6: قيود اليومية -->
                       <div class="tdb-kpi-mirror-card">
                         <div class="tdb-kpi-icon-box orange"><i class="fa-solid fa-book-journal-whills"></i></div>
-                        <div class="tdb-kpi-val">0</div>
+                        <div class="tdb-kpi-val">1,326</div>
                         <div class="tdb-kpi-label">قيود اليومية</div>
                       </div>
 
                       <!-- 7: الفواتير -->
                       <div class="tdb-kpi-mirror-card">
                         <div class="tdb-kpi-icon-box yellow"><i class="fa-solid fa-file-invoice-dollar"></i></div>
-                        <div class="tdb-kpi-val">0</div>
+                        <div class="tdb-kpi-val">642</div>
                         <div class="tdb-kpi-label">الفواتير</div>
                       </div>
                     </div>
@@ -575,7 +599,7 @@
                         <div class="tdb-fin-metric-box">
                           <div class="tdb-fin-metric-info">
                             <div class="lbl">عدد الحسابات</div>
-                            <div class="val">0</div>
+                            <div class="val">131</div>
                           </div>
                           <div class="tdb-fin-metric-icon teal"><i class="fa-solid fa-list-check"></i></div>
                         </div>
@@ -583,7 +607,7 @@
                         <div class="tdb-fin-metric-box">
                           <div class="tdb-fin-metric-info">
                             <div class="lbl">إجمالي المدين</div>
-                            <div class="val green">0.00</div>
+                            <div class="val green">486,250.00</div>
                           </div>
                           <div class="tdb-fin-metric-icon green"><i class="fa-solid fa-arrow-down"></i></div>
                         </div>
@@ -591,7 +615,7 @@
                         <div class="tdb-fin-metric-box">
                           <div class="tdb-fin-metric-info">
                             <div class="lbl">إجمالي الدائن</div>
-                            <div class="val red">0.00</div>
+                            <div class="val red">486,250.00</div>
                           </div>
                           <div class="tdb-fin-metric-icon red"><i class="fa-solid fa-arrow-up"></i></div>
                         </div>
@@ -1345,22 +1369,22 @@
                 <div class="phone-kpi-grid">
                   <div class="phone-kpi-tile green">
                     <div class="phone-kpi-tile-icon"><i class="fa-solid fa-cubes"></i></div>
-                    <div class="phone-kpi-tile-val">0</div>
+                    <div class="phone-kpi-tile-val">248</div>
                     <div class="phone-kpi-tile-lbl">الأصناف</div>
                   </div>
                   <div class="phone-kpi-tile teal">
                     <div class="phone-kpi-tile-icon"><i class="fa-solid fa-warehouse"></i></div>
-                    <div class="phone-kpi-tile-val">0</div>
+                    <div class="phone-kpi-tile-val">3</div>
                     <div class="phone-kpi-tile-lbl">المخازن</div>
                   </div>
                   <div class="phone-kpi-tile blue">
                     <div class="phone-kpi-tile-icon"><i class="fa-solid fa-truck"></i></div>
-                    <div class="phone-kpi-tile-val">0</div>
+                    <div class="phone-kpi-tile-val">18</div>
                     <div class="phone-kpi-tile-lbl">الموردون</div>
                   </div>
                   <div class="phone-kpi-tile yellow">
                     <div class="phone-kpi-tile-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
-                    <div class="phone-kpi-tile-val">0</div>
+                    <div class="phone-kpi-tile-val">642</div>
                     <div class="phone-kpi-tile-lbl">الفواتير</div>
                   </div>
                   <div class="phone-kpi-tile purple">
@@ -1400,17 +1424,17 @@
                   <div class="phone-fin-grid">
                     <div class="phone-fin-box">
                       <div class="lbl">إجمالي المدين</div>
-                      <div class="val green">0.00 ر.س</div>
+                      <div class="val green">486,250.00 ر.س</div>
                       <i class="fa-solid fa-arrow-down icon-fin"></i>
                     </div>
                     <div class="phone-fin-box">
                       <div class="lbl">إجمالي الدائن</div>
-                      <div class="val red">0.00 ر.س</div>
+                      <div class="val red">486,250.00 ر.س</div>
                       <i class="fa-solid fa-arrow-up icon-fin"></i>
                     </div>
                     <div class="phone-fin-box">
                       <div class="lbl">عدد الحسابات</div>
-                      <div class="val">0</div>
+                      <div class="val">131</div>
                       <i class="fa-solid fa-list-check icon-fin"></i>
                     </div>
                   </div>
@@ -2031,8 +2055,8 @@
   </div>
 
   <!-- Scripts -->
-  <script src="assets/js/main.js?v=2026120602"></script>
-  <script src="assets/js/sector-picker.js?v=2026120602"></script>
-  <script src="assets/js/compare.js?v=2026120602"></script>
+  <script src="assets/js/main.js?v=2026121101"></script>
+  <script src="assets/js/sector-picker.js?v=2026121101"></script>
+  <script src="assets/js/compare.js?v=2026121101"></script>
 </body>
 </html>
